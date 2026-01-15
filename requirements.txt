@@ -1,0 +1,8 @@
+streamlit
+numpy
+torch
+torchvision
+pillow
+requests
+PyPDF2
+nltk
